@@ -56,6 +56,13 @@ Eine Aufgabe ist zu jedem Zeitpunkt in genau einem dieser Zustände:
 | **Pünktlichkeitsquote** | Hauptmetrik aus I-001: Anteil der rechtzeitig erledigten Aufgaben an allen Aufgaben mit verstrichener Frist, ohne zurückgezogene. Ziel: 80 %. | `puenktlichkeitsquote` |
 | **Übersicht „Heute“ / „Diese Woche“** | Die Aufgaben, deren Frist heute bzw. in der laufenden Kalenderwoche (Montag bis Sonntag) liegt. | `UebersichtHeute`, `UebersichtWoche` |
 
+## Zwischen den Bereichen
+
+| Begriff | Bedeutung | Im Code |
+|---|---|---|
+| **Mitgliederauskunft** | Die einzige Stelle, über die der Bereich Aufgaben etwas über Mitglieder erfährt: Zugehörigkeit zur Familie, Rolle, Elternteile der Familie, Name. Siehe `docs/kontext-karte.md`. | `Mitgliederauskunft` |
+| **Mitglieds-ID / Familien-ID** | Kennung eines Mitglieds bzw. einer Familie. Aufgaben speichert nur diese, nie Namen oder Rollen. | `MitgliedId`, `FamilieId` |
+
 ## Bewusst noch nicht im Glossar
 
 Diese Begriffe gibt es im MVP nicht. Sie kommen erst mit einem eigenen Intent: Einkauf (Issue #6), Aufgabe ohne Termin (#26), Tauschen (#29), „an die Eltern“ zuweisen (#30), Erinnerung (#27, nach dem MVP), Punkte, Gast.
