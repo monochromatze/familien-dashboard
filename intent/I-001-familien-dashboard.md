@@ -19,7 +19,7 @@ Begleitende Probleme aus denselben Interviews: kurzfristige Termine/Abholzeiten 
 ## Gewünschtes Ergebnis
 Jede Aufgabe hat eine **verantwortliche Person und eine Frist**, ist für alle sichtbar und wird **erledigt gemeldet und von einem Elternteil bestätigt**. Niemand muss nachfragen, wer dran ist.
 
-**Erfolgsmaß (Hauptmetrik):** Anteil der **rechtzeitig erledigten Aufgaben** an allen Aufgaben mit Frist. Eine Aufgabe zählt als rechtzeitig, wenn sie bis zur Frist als erledigt gemeldet **und** bestätigt wurde.
+**Erfolgsmaß (Hauptmetrik):** Anteil der **rechtzeitig erledigten Aufgaben** an allen Aufgaben mit Frist. Eine Aufgabe zählt als rechtzeitig, wenn sie bis zur Frist als erledigt **gemeldet** wurde **und** diese Meldung bestätigt ist (die Bestätigung darf nach der Frist kommen). Ohne Bestätigung zählt sie nicht als erledigt. *(Geändert am 2026-12-02, Issue #27)*
 **Zielwert nach 3 Monaten Nutzung:** mindestens **80 %**. *(Vorläufig: Es gibt noch keine Basismessung. Der Wert wird nach den ersten 4 Wochen Nutzung überprüft.)*
 
 Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche“) bleibt als Begleitmetrik für Aktivität.
@@ -51,7 +51,6 @@ Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche
 
 ## Offene Fragen
 - **80 %** ist ein Schätzwert ohne Basismessung. Wie messen wir den heutigen Stand (z. B. vier Wochen Aufgaben notieren)?
-- Was passiert mit einer Aufgabe, die **nicht bestätigt** wird, obwohl das Kind sie gemeldet hat? Für den MVP entschieden (siehe unten), die eigentliche Frage bleibt offen: Issue #27.
 - Kinder ohne Smartphone: Reicht ein Tablet im Heimnetz, oder braucht es einen PIN-Login pro Kind?
 
 ## Entschieden (2026-11-16)
@@ -62,11 +61,16 @@ Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche
 - **Einkauf** ist nicht Teil des MVP (Issue #6, Label `idee`).
 - **Aufgaben ohne Termin** gibt es im MVP nicht, Person und Frist bleiben Pflicht (Issue #26).
 - **Aufgaben sind bearbeitbar** (Person, Beschreibung) und können zurückgezogen werden. Die **Frist bleibt unveränderlich**; bei einem Fehler: zurückziehen und neu anlegen.
-- **Nicht bestätigt gilt als nicht erledigt.** Bekanntes Problem, Entscheidung später (Issue #27).
+- **Nicht bestätigt gilt als nicht erledigt.** Bekanntes Problem, ~~Entscheidung später~~ entschieden am 2026-12-02 (Issue #27, siehe unten).
 - **Mitglieder** werden von einem Elternteil angelegt und sind sofort in der App verfügbar. Die Einladung folgt danach und ist der Weg zum eigenen Zugang.
 - **Familie anlegen** geschieht auf dem Startscreen. Wer sie anlegt, ist ein Elternteil.
 - **Kinder dürfen Aufgaben anlegen**, für sich selbst und für Elternteile. Das ändert die Aussage oben („Elternteil legt Aufgaben an").
-- **Sichtbarkeit:** Elternteile sehen alle Aufgaben der Familie, Kinder nur ihre eigenen. Das schränkt das Ziel „für alle sichtbar" für Kinder ein. Tauschen von Aufgaben ist eine spätere Idee (Issue #29), ebenso „Kind weist Aufgabe den Eltern zu, ohne bestimmte Person" (Issue #30).
+- **Sichtbarkeit:** Elternteile sehen alle Aufgaben der Familie, Kinder nur ihre eigenen (und seit 2026-12-02 auch die, die sie selbst angelegt haben). Das schränkt das Ziel „für alle sichtbar" für Kinder ein. Tauschen von Aufgaben ist eine spätere Idee (Issue #29), ebenso „Kind weist Aufgabe den Eltern zu, ohne bestimmte Person" (Issue #30).
 - **Korrigieren und Zurückziehen** darf nur, wer die Aufgabe angelegt hat, und nur vor der Meldung.
 - **Gemeldet = nicht mehr bearbeitbar.** Eine Meldung lässt sich im MVP nicht zurücknehmen.
-- **Offen:** Wer bestätigt eine Aufgabe, die einem Elternteil zugewiesen ist? Issue #28.
+- ~~Offen: Wer bestätigt eine Aufgabe, die einem Elternteil zugewiesen ist?~~ Entschieden am 2026-12-02, siehe unten.
+
+## Entschieden (2026-12-02)
+- **Metrik zählt den Meldezeitpunkt** (Issue #27): Rechtzeitig ist eine Aufgabe, die bis zur Frist gemeldet und danach (auch später) bestätigt wurde. Bleibt die Bestätigung ganz aus, zählt sie nicht als erledigt. Eine **Erinnerung** an das Elternteil kommt erst nach dem MVP.
+- **Aufgaben für ein Elternteil bestätigt das andere Elternteil** (Issue #28). Gibt es kein anderes Elternteil in der Familie, gilt die Aufgabe mit der Meldung als erledigt.
+- **Ein Kind sieht die Aufgaben, die es selbst angelegt hat**, auch wenn sie einem Elternteil zugewiesen sind. Es darf sie ja auch korrigieren und zurückziehen.
