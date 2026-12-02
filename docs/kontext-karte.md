@@ -55,10 +55,10 @@ Diese Fragen bündelt **eine** schmale Schnittstelle, die **Mitgliederauskunft**
 - **Keine gemeinsamen Klassen** außer den IDs. `Mitglied` gibt es nur in Familie & Zugang. Aufgaben spricht von `zugewiesenAn: MitgliedId`.
 - **Keine Ereignisse als Code** zwischen den Bereichen (DDD-Lite, siehe `KURS.md` Modul 6). Ein direkter Aufruf der Mitgliederauskunft reicht.
 
-## Offene Fragen
+## Nach dem MVP
 
-1. **Familie löschen:** Der Intent verlangt, dass eine Familie vollständig löschbar (und exportierbar) ist. Im Event Storming fehlt dafür ein Ereignis. Das Löschen müsste dann auch die Aufgaben entfernen, und damit ginge zum ersten Mal ein Pfeil von Familie zu Aufgaben. Gehört es in den MVP, oder kommt es später?
-2. **Mitglied entfernen:** Gibt es im MVP nicht (kein Ereignis). Was passiert später mit seinen offenen Aufgaben? Erst klären, wenn es gebraucht wird.
+- **Familie löschen** (entschieden am 2026-12-02, Issue #39): Nicht im MVP. Wenn es kommt, muss das Löschen auch die Aufgaben entfernen. Dann geht zum ersten Mal ein Pfeil von Familie & Zugang zu Aufgaben, und diese Karte wird angepasst.
+- **Mitglied entfernen:** Gibt es im MVP nicht (kein Ereignis). Was später mit seinen offenen Aufgaben passiert, klären wir, wenn es gebraucht wird.
 
 ## Folge für den Code (Entscheidung im ADR)
 
