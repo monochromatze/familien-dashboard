@@ -303,10 +303,10 @@ Tag v* ─► Freigabe durch dich (Environment "prod") ─►
 *Der Bereich „Einkauf“ und das `Punktekonto` entfallen im MVP (siehe `intent/I-001`). Sie kommen frühestens mit einem späteren Intent zurück.*
 
 - 📥 intent.md, Glossar, Kontext-Karte
-- 🤖 Claude schreibt `specs/S-001-aemtchen.md` ([Vorlage](vorlagen/spec.md)) mit **Akzeptanzkriterien im Format Gegeben/Wenn/Dann**
+- 🤖 Claude schreibt `specs/S-001-aufgaben.md` ([Vorlage](vorlagen/spec.md)) mit **Akzeptanzkriterien im Format Gegeben/Wenn/Dann**
 - 🔍 **Du reviewst die Spec.** Hier liegt der größte Hebel: Was hier unklar ist, wird im Code falsch.
 
-✅ `docs/glossar.md`, `docs/kontext-karte.md`, `specs/S-001-aemtchen.md`, ADR „Modularer Monolith und DDD-Lite“ (hält fest, wo taktische Muster gelten und wo nicht)
+✅ `docs/glossar.md`, `docs/kontext-karte.md`, `specs/S-001-aufgaben.md`, ADR „Modularer Monolith und DDD-Lite“ (hält fest, wo taktische Muster gelten und wo nicht)
 
 ---
 

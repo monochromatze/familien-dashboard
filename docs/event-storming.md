@@ -57,7 +57,7 @@ Entscheidungen, die hier eingeflossen sind: Mitglieder werden angelegt und sind 
 5. Einladung ist abgelaufen *(statt „nicht angenommen": Etwas, das nicht passiert, ist kein Ereignis)*
 
 **Bereich Aufgaben**
-6. Aufgabe wurde erstellt (Person, Beschreibung, Frist)
+6. Aufgabe wurde angelegt (Person, Beschreibung, Frist)
 7. Aufgabe wurde korrigiert (Person oder Beschreibung, nie die Frist) *(ersetzt „versehentlich angelegt" und „falsche Angaben")*
 8. Aufgabe wurde zurückgezogen
 9. Aufgabe wurde als erledigt gemeldet
@@ -79,7 +79,7 @@ Ein Command ist die Handlung davor, in der Gegenwart. Sie kann scheitern, wenn e
 | Einladung versenden | Elternteil | 3 |
 | Einladung annehmen | eingeladene Person | 4 |
 | *(Zeit vergeht, 7 Tage)* | System | 5 |
-| Aufgabe erstellen | Elternteil (für alle) oder Kind (nur für sich und für Elternteile) | 6 |
+| Aufgabe anlegen | Elternteil (für alle) oder Kind (nur für sich und für Elternteile) | 6 |
 | Aufgabe korrigieren (nur vor der Meldung) | Person, die die Aufgabe angelegt hat | 7 |
 | Aufgabe zurückziehen (nur vor der Meldung) | Person, die die Aufgabe angelegt hat | 8 |
 | Aufgabe als erledigt melden | zugewiesene Person | 9 |
