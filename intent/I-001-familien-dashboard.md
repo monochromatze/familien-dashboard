@@ -36,7 +36,7 @@ Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche
 3. Übersicht **„Heute“ und „Diese Woche“** (kein vollständiger Kalender)
 
 ## Einschränkungen
-- **Datenschutz:** Alles läuft lokal, keine Cloud, keine Weitergabe. Kein Tracking durch Dritte. **Kinderdaten minimal** (Vorname oder Spitzname, kein Geburtsdatum, kein Foto, kein Standort). Eine Familie ist **vollständig löschbar** (und exportierbar).
+- **Datenschutz:** Alles läuft lokal, keine Cloud, keine Weitergabe. Kein Tracking durch Dritte. **Kinderdaten minimal** (Vorname oder Spitzname, kein Geburtsdatum, kein Foto, kein Standort). *(Export und vollständiges Löschen einer Familie kommen nach dem MVP, siehe unten.)*
 - **Kosten:** Keine kostenpflichtigen Dienste.
 - **Zeit:** 5–8 Stunden pro Woche, ca. 12 Wochen bis zur ersten Version auf Prod.
 - **Ausdrücklich NICHT dabei:**
@@ -48,6 +48,7 @@ Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche
   - Zugriff von außerhalb des Heimnetzes
   - **Fristverschiebung:** Im MVP kann eine Frist nach dem Anlegen nicht verschoben werden. Wie oft Fristen verschoben werden, messen wir erst später (Folgeversion).
   - Rolle **Gast**
+  - **Familie vollständig löschen und exportieren** (Issue #39, entschieden am 2026-12-02)
 
 ## Offene Fragen
 - **80 %** ist ein Schätzwert ohne Basismessung. Wie messen wir den heutigen Stand (z. B. vier Wochen Aufgaben notieren)?
@@ -74,3 +75,4 @@ Die North Star aus dem Kurs („Erledigte Aufgaben pro aktiver Familie und Woche
 - **Metrik zählt den Meldezeitpunkt** (Issue #27): Rechtzeitig ist eine Aufgabe, die bis zur Frist gemeldet und danach (auch später) bestätigt wurde. Bleibt die Bestätigung ganz aus, zählt sie nicht als erledigt. Eine **Erinnerung** an das Elternteil kommt erst nach dem MVP.
 - **Aufgaben für ein Elternteil bestätigt das andere Elternteil** (Issue #28). Gibt es kein anderes Elternteil in der Familie, gilt die Aufgabe mit der Meldung als erledigt.
 - **Ein Kind sieht die Aufgaben, die es selbst angelegt hat**, auch wenn sie einem Elternteil zugewiesen sind. Es darf sie ja auch korrigieren und zurückziehen.
+- **Familie vollständig löschen und exportieren** ist nicht Teil des MVP (Issue #39). Aufgefallen beim Schreiben der Kontext-Karte: Es gab dafür weder Ereignis noch Regel.
