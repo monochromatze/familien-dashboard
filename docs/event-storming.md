@@ -62,9 +62,9 @@ Entscheidungen, die hier eingeflossen sind: Mitglieder werden angelegt und sind 
 8. Aufgabe wurde zurückgezogen
 9. Aufgabe wurde als erledigt gemeldet
 10. Aufgabe wurde bestätigt
-11. Aufgabe ist überfällig *(zeitgesteuert: Die Frist ist verstrichen, ohne dass bestätigt wurde)*
+11. Aufgabe ist überfällig *(zeitgesteuert: Die Frist ist verstrichen, ohne dass die Aufgabe gemeldet wurde. Geändert am 2026-12-02: vorher „ohne dass bestätigt wurde“, siehe Issue #27)*
 
-**Kein Ereignis, sondern ein Zustand:** „erledigt, aber nicht bestätigt". Das ist die Lücke zwischen 9 und 10. Offene Frage: Issue #27.
+**Kein Ereignis, sondern ein Zustand:** „erledigt, aber nicht bestätigt". Das ist die Lücke zwischen 9 und 10. Entschieden am 2026-12-02 (Issue #27): Für die Pünktlichkeit zählt der Zeitpunkt der Meldung (9). Ohne Bestätigung (10) gilt die Aufgabe trotzdem nicht als erledigt.
 
 **Nicht im MVP:** alle Ereignisse zum Einkauf (Issue #6) und „Aufgabe ohne Termin" (Issue #26).
 
@@ -83,7 +83,8 @@ Ein Command ist die Handlung davor, in der Gegenwart. Sie kann scheitern, wenn e
 | Aufgabe korrigieren (nur vor der Meldung) | Person, die die Aufgabe angelegt hat | 7 |
 | Aufgabe zurückziehen (nur vor der Meldung) | Person, die die Aufgabe angelegt hat | 8 |
 | Aufgabe als erledigt melden | zugewiesene Person | 9 |
-| Aufgabe bestätigen | Elternteil | 10 |
+| Aufgabe bestätigen | Elternteil (bei Aufgaben eines Elternteils: das andere Elternteil) | 10 |
+| *(Meldung einer Aufgabe des einzigen Elternteils)* | System, zusammen mit 9 | 10 |
 | *(Zeit vergeht, Frist verstreicht)* | System | 11 |
 
 Mit ❓ markierte Stellen sind Annahmen von mir und müssen von dir bestätigt oder geändert werden.
@@ -97,12 +98,12 @@ Eine Regel sagt, was **immer** gelten muss. Hier entscheidet sich später, welch
 | A1 | Jede Aufgabe hat genau eine verantwortliche Person und eine Frist. | Intent |
 | A2 | Die Frist einer Aufgabe ändert sich nach dem Anlegen nie. | Entschieden |
 | A3 | Nur die zugewiesene Person meldet eine Aufgabe als erledigt. | Annahme |
-| A4 | Nur ein Elternteil bestätigt, und nur eine als erledigt gemeldete Aufgabe. *(Für den MVP so. Wer bei Aufgaben für ein Elternteil bestätigt, ist offen: Issue #28.)* | Intent, Entschieden |
-| A5 | Nicht bestätigt gilt als nicht erledigt. | Entschieden |
+| A4 | Nur ein Elternteil bestätigt, und nur eine als erledigt gemeldete Aufgabe. Niemand bestätigt eine Aufgabe, die ihm selbst zugewiesen ist: Aufgaben eines Elternteils bestätigt das andere Elternteil. Gibt es kein anderes Elternteil, gilt die Aufgabe mit der Meldung als bestätigt. *(Issue #28)* | Intent, Entschieden |
+| A5 | Nicht bestätigt gilt als nicht erledigt. Rechtzeitig ist eine Aufgabe, wenn die **Meldung** vor der Frist lag und sie bestätigt ist (die Bestätigung darf später kommen). *(Issue #27)* | Entschieden |
 | A6 | Zurückgezogene Aufgaben zählen in keiner Auswertung. | Annahme |
 | A7 | Sobald eine Aufgabe als erledigt gemeldet ist, ist sie nicht mehr bearbeitbar und nicht mehr zurückziehbar. Eine Meldung lässt sich nicht zurücknehmen. | Entschieden |
 | A8 | Ein Kind legt Aufgaben nur für sich selbst und für Elternteile an. | Entschieden |
-| A9 | Elternteile sehen alle Aufgaben der Familie (eigene, die der Kinder, die der Eltern). Kinder sehen nur ihre eigenen Aufgaben, und die, die sie selbst angelegt haben. ❓ | Entschieden + Annahme |
+| A9 | Elternteile sehen alle Aufgaben der Familie (eigene, die der Kinder, die der Eltern). Kinder sehen nur ihre eigenen Aufgaben, und die, die sie selbst angelegt haben. | Entschieden |
 | A10 | Nur wer eine Aufgabe angelegt hat, darf sie vor der Meldung korrigieren oder zurückziehen. | Entschieden |
 | F1 | Eine Familie hat immer mindestens ein Elternteil. Wer die Familie anlegt, ist ein Elternteil. | Entschieden |
 | F2 | Eine Einladung ist 7 Tage gültig und nur einmal verwendbar. | Entschieden |
@@ -118,11 +119,15 @@ Eine Regel sagt, was **immer** gelten muss. Hier entscheidet sich später, welch
 - Eine versehentliche Meldung lässt sich im MVP nicht zurücknehmen. Das Elternteil bestätigt in dem Fall einfach nicht.
 - Idee für später: Ein Kind weist eine Aufgabe „den Eltern" zu, ohne eine bestimmte Person zu wählen (Issue #30).
 
+## Geklärt am 2026-12-02
+
+- **Gemeldet, aber nie bestätigt (Issue #27):** Für die Pünktlichkeit zählt der Zeitpunkt der Meldung. Ohne Bestätigung gilt die Aufgabe nicht als erledigt. Eine Erinnerung an die Eltern kommt erst nach dem MVP.
+- **Aufgabe für ein Elternteil (Issue #28):** Das andere Elternteil bestätigt. Gibt es keins, gilt die Aufgabe mit der Meldung als erledigt.
+- **Aufgaben, die ein Kind für ein Elternteil angelegt hat (A9):** Das Kind sieht sie. Die Annahme ist damit bestätigt.
+
 ## Offene Fragen
 
-1. **Aufgabe für ein Elternteil: Wer bestätigt?** Issue #28.
-2. **Gemeldet, aber nie bestätigt:** Issue #27.
-3. **Aufgaben, die ein Kind für ein Elternteil angelegt hat (A9):** Das Kind darf sie korrigieren und zurückziehen (A10), also muss es sie auch sehen können. Ist das so gewollt? Ich habe es als Annahme eingetragen.
+*Keine offenen Fragen zum Event Storming.*
 
 ## Beobachtungen aus Gesprächen mit der Familie
 
